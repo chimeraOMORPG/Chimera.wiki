@@ -77,3 +77,5 @@ A titolo esemplificativo ed ovviamente non esaustivo, si potrebbe avere un piane
 Ora più o meno è tutto chiaro, l’intero universo di Chimèra dovrebbe essersi dipanato dinanzi ai vostri occhi ed avreste già dovuto individuare le navi da combattimento in fiamme al largo dei bastioni di Orione e vedere i raggi B balenare nel buio vicino alle porte di Tannhäuser… (Cit.)
 In realtà un altro nodo da sciogliere c’è: come possono le civiltà pre-curvatura, cioè quelle civiltà ad esempio ambientate al tempo del medioevo viaggiare tra i pianeti?
 Conseguentemente la sottoscrizione dei patti universali e l’ingresso nella Federazione, quest’ultima fornirà i membri che ne sono sforniti, della necessaria tecnologia.
+
+V. 1.0 20/01/2023 
