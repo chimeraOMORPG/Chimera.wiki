@@ -1,7 +1,4 @@
-﻿# Chimèra - raising universe
-
-
-## Premesse:
+﻿## Premesse:
 Per comprendere il progetto Chimèra occorre avere un minimo di conoscenze tecnico-informatiche oltre che di logica delle reti per calcolatori; senza di queste Chimèra non risulterebbe tanto diverso da un normale videogioco RPG.
 
 
