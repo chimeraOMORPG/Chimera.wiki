@@ -71,7 +71,7 @@ Ce n’è davvero per ogni gusto ma dovevamo fare una scelta, e cercare di riuni
 Qualsiasi appassionato di StarTrek a questo punto saprebbe rispondere:
 Abbiamo pensato all’ambientazione di Chimèra partendo dal presupposto che nel suo universo ciascuna civiltà può raggiungere livelli di sviluppo ed evoluzione differenti ed anche quelle i cui anni di esistenza coincidono tra loro presenteranno necessariamente enormi differenze in termini biologici, politici e religiosi.
 Questo assunto garantisce un’enorme libertà ai proprietari delle istanze di gioco che quindi potranno creare i loro pianeti dagli usi e costumi più svariati rimanendo sempre credibili.
-A titolo esemplificativo ed ovviamente non esaustivo, si potrebbe avere un pianeta Cyberpuk, piuttosto che uno Steampunk ed ovviamente anche il classico Fantasy medievale.
+A titolo esemplificativo ed ovviamente non esaustivo, si potrebbe avere un pianeta Cyberpunk, piuttosto che uno Steampunk ed ovviamente anche il classico Fantasy medievale.
 
 ## Un pizzico di tecnologia, quanto basta…
 Ora più o meno è tutto chiaro, l’intero universo di Chimèra dovrebbe essersi dipanato dinanzi ai vostri occhi ed avreste già dovuto individuare le navi da combattimento in fiamme al largo dei bastioni di Orione e vedere i raggi B balenare nel buio vicino alle porte di Tannhäuser… (Cit.)
