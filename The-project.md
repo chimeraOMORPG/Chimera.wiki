@@ -14,7 +14,7 @@ Questo gioco consiste in un Role Playing Game ambientato in un mondo virtuale pe
 ## Federazione, fediverso e cose simili:
 
 Il mondo virtuale di gioco consiste in un intero “universo federato” in continua espansione; per via della sua natura open source infatti chiunque potrà aggiungere all’universo di Chimèra il proprio server di gioco che avrà pari importanza e visibilità di tutti quelli già esistenti.
-Quanto appena espresso è il significato intrinseco di fediverso (link to  https://en.wikipedia.org/wiki/Fediverse) in ambito social network, per cui tante unità chiamate istanze, di per sé indipendenti interagendo tra loro si uniscono in una federazione a formare l’universo intero.
+Quanto appena espresso è il significato intrinseco di <a href="https://en.wikipedia.org/wiki/Fediverse">"fediverso"</a> in ambito social network, per cui tante unità chiamate istanze, di per sé indipendenti interagendo tra loro si uniscono in una federazione a formare l’universo intero.
 Per quanto questo possa sembrare il normale comportamento di un gioco Massively Multiplayer Online Role-Playing Game comunemente detto “MMORPG”, le meccaniche sono parecchio diverse; brevemente, si prenda ad esempio World of Warcraft:<br>
 ### 1) Confronto con <a href="https://worldofwarcraft.com">World of Warcraft</a> e simili:
 <img src="https://user-images.githubusercontent.com/7826178/213744211-24644d67-b217-4cf0-8710-df2f7365c267.jpg" alt="mmorpg standard network diagram"><br>
