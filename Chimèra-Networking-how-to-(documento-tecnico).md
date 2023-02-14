@@ -19,7 +19,7 @@ Inoltre il server di AUTENTICAZIONE invia i TOKEN generati a tutti i SERVER DI G
 ### Il CLIENT DI GIOCO
 Il CLIENT DI GIOCO, che è ciò di cui il 99% degli utenti si servirà direttamente, viene eseguito solitamente su normali PC desktop o potenti PC configurati appositamente per il gaming; trovandosi  questi in una LAN la loro sicurezza dipende dalla configurazione della rete e dei suoi apparati e comunque non è una responsabilità di Chimèra che una volta eseguito si limita a richiedere all'utente USER, PASSWORD ed indirizzo del SERVER DI GIOCO ed una volta ricevuti, ad inviarli per la verifica al server GATEWAY per poi attendere la sua risposta entro un termine temporale congruo ma comunque stabilito; questa potrà arriverà negativa oppure positiva ed accompagnata dal TOKEN con cui effettuerà poi l'autenticazione/connessione sul/al SERVER DI GIOCO.<br>
 ### Il server di AUTENTICAZIONE
-Forse la parte più semplice dell'intera infrastruttura di rete ma neache la più delicata perché raccoglie i dati sensibili degli utenti; non esposto ad internet su nessuna porta logica, riceve la richiesta di verifica dell'autenticazione da parte del/i server GATEWAY, risponde negativamente o positivamente allegando eventualmente il TOKEN a seconda dell'esito ed interrompe la connessione.<br>
+Forse la parte più semplice dell'intera infrastruttura di rete ma anche la più delicata perché raccoglie i dati sensibili degli utenti; non esposto ad una WAN su nessuna porta logica non può ricevere connessioni se non sulla LAN da parte del server GATEWAY per le richieste di verifica dell'autenticazione e gli risponde negativamente o positivamente allegando l'eventuale TOKEN a seconda dell'esito, dopodiché interrompe immediatamente la connessione.<br>
 Nel caso di autenticazione positiva invia a tutti i SERVER DI GIOCO il TOKEN generato in maniera che quel CLIENT DI GIOCO e soltanto quello, possa connettersi al SERVER DI GIOCO indicato.
 ### Il server GATEWAY
 Questa è la parte più importante dal punto di vista tecnico dell'intera struttura di rete; è qui che si connettono direttamente gli utenti con i loro CLIENT DI GIOCO ed è qui che si connettono eventuali hacker e malintenzionati poiché è la parte che ascolta...<br>
@@ -33,8 +33,6 @@ In caso venga rilevato un attacco le contromisure che il server GATEWAY può met
 Mentre una volta stabilito che la richiesta di connessione è valida e sicura, vengono presi i dati inviati dal CLIENT DI GIOCO
 
 
-
-il server di AUTENTICAZIONE quindi non è direttamente esposto ad una WAN e può stabilire connessioni soltanto con i/il server GATEWAY.
 
 
 
