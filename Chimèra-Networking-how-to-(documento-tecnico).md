@@ -35,7 +35,7 @@ La connessione viene mantenuta aperta fintanto che arriva la risposta, che sarà
 ### Il SERVER DI GIOCO
 Come indica il nome stesso, questo server contiene il gioco vero e proprio; non è assolutamente possibile stabilire connessioni durature con questi server se non si possiede un TOKEN valido, non scaduto, generato da un server di AUTENTICAZIONE.<br>
 Su questa piattaforma software non risiede nessun dato personale dell'utente, soltanto dati di gioco dei personaggi giocanti.<br>
-Il SERVER DI GIOCO è sempre in ascolto, come il server GATEWAY, non appena riceve una connessione richiede immediatamente un TOKEN, in mancanza del quale chiude la connessione; anche qui sono presenti i meccanismi di protezione e le contromisure che agiscono sul server GATEWAY.<br>
+Il SERVER DI GIOCO è sempre in ascolto, come il server GATEWAY, non appena riceve una connessione richiede immediatamente un TOKEN, in mancanza del quale antro un tempo congruo ma stabilito o in presenza di uno non valido, chiude la connessione; anche qui sono presenti i meccanismi di protezione e le contromisure che agiscono sul server GATEWAY.<br>
 Accetta connessioni dai server di AUTENTICAZIONE e ne riceve i TOKEN appena generati, che mantiene sino alla loro scadenza.
 
 
