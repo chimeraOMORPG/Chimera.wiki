@@ -6,7 +6,7 @@ Solitamente, a seconda del sistema operativo dell'host, si riesce a controllare 
 Consiglio una distribuzione Linux senza Desktop Environmenment, personalmente utilizzo Ubuntu server lts<br>
 Potreste utilizzare il seguente script systemd per avviare un server Chimèra:<br>
 `sudo nano /etc/systemd/system/chimera_gw_server`<br>
-Riempire il file con questo testo
+Riempire il file con questo testo (avendo cura di MODIFICARE user e userGroup con i vostri).
 
 `Description=Chimera gateway server under Godot Engine`<br>
 `After=network.target`<br>
