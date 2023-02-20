@@ -1,6 +1,6 @@
 # Modello di comunicazione
-Chimèra è un gioco multiplayer online quindi per definizione la sua infrastruttura di rete è connessa ad internet e di conseguenza esposta ad ogni tipo di minaccia.
-Premesso che le misure che si possono mettere in campo non saranno mai sicure al 100%, ad ogni modo si è lavorato molto su questo aspetto, anche a garanzia della riservatezza dei dati personali degli utenti come userID, passwords ed indirizzi email.<br>
+Chimèra è un gioco multiplayer online quindi per definizione la sua infrastruttura di rete è connessa ad internet e di conseguenza esposta ad ogni tipo di minaccia.<br>
+Premesso che le misure che si possono mettere in campo non saranno mai sicure al 100%, si è lavorato molto su questo aspetto, anche a garanzia della riservatezza dei dati personali degli utenti come userID, passwords ed indirizzi email.<br>
 Tutti questi dati infatti vengono salvati in maniera criptata, inoltre la struttura di comunicazione delle varie componenti che costituiscono Chimèra è pensata ed ingegnerizzata per dare molto filo da torcere ad eventuali malintenzionati.
 Quello che leggete qui normalmente non andrebbe scritto perché agevola il lavoro di malintenzionato, ma sappiamo anche che queste persone sono abbastanza abili da scaricare il codice e capire tutto questo in autonomia, visto che parliamo di un progetto open sources per cui non ci faremo scrupoli nello spiegare come funziona.
 
@@ -8,14 +8,13 @@ Quello che leggete qui normalmente non andrebbe scritto perché agevola il lavor
 Il CLIENT DI GIOCO richiede che vengano inseriti:
 * USER
 * PASSWORD
-* Indirizzo del server di gioco
 
-Questi 3 dati sono necessari, se anche soltanto uno manca non sarà possibile procedere.<br>
+Questi dati sono necessari, se uno manca non sarà possibile procedere.<br>
 Premendo il pulsante di connessione verrà inviata una richiesta di autenticazione ad un server GATEWAY (il suo numero dipende dal numero di giocatori esistenti e quindi dal carico/affollamento che questi determinano) che, fatte le opportune verifiche di congruità sul client, se lo ritiene affidabile passa i dati al server di AUTENTICAZIONE.<br>
 Qui sono contenuti i dati degli utenti (attenzione non i dati di gioco dei personaggi controllati dagli utenti, bensì i dati personali quali USER, PASSWORD, indirizzo email etc.) e quindi è qui che avviene effettivamente l'autenticazione.<br>
 Fatta la verifica, il risultato viene inviato indietro al GATEWAY che a sua volta lo rimanda al CLIENT DI GIOCO; in caso l'autenticazione abbia fallito, quest'ultimo non potrà connettersi al SERVER DI GIOCO.<br>
-Nel caso l'autenticazione abbia avuto successo, viene inviato indietro assieme alla risposta, anche un TOKEN, cioè una stringa univoca che identificherà il CLIENT DI GIOCO e gli permetterà di connettersi al SERVER DI GIOCO.<br>
-Inoltre il server di AUTENTICAZIONE invia i TOKEN generati a tutti i SERVER DI GIOCO dell'universo/multiverso Chimèra per cui a quel punto ci si potrà connettere al SERVER DI GIOCO scelto in fase di richiesta ed autenticazione.
+Nel caso l'autenticazione abbia avuto successo, vengono inviati indietro assieme all'esito dell'autenticazione, anche una lista dei SERVER DI GIOCO disponibili (che in gioco corrispondono ai pianeti dell'universo aderenti alla Federazione Chimèra) ed un TOKEN, cioè una stringa univoca che identificherà il CLIENT DI GIOCO e gli permetterà di connettersi al SERVER DI GIOCO che sceglierà<br>
+Inoltre il server di AUTENTICAZIONE invia i TOKEN generati a tutti i SERVER DI GIOCO dell'universo/multiverso Chimèra per cui a quel punto ci si potrà connettere al SERVER DI GIOCO preferito.
 ### Il CLIENT DI GIOCO
 Il CLIENT DI GIOCO, che è ciò di cui il 99% degli utenti si servirà direttamente, viene eseguito solitamente su normali PC desktop o potenti PC configurati appositamente per il gaming; trovandosi  questi in una LAN la loro sicurezza dipende dalla configurazione della rete e dei suoi apparati e comunque non è una responsabilità di Chimèra che una volta eseguito si limita a richiedere all'utente USER, PASSWORD ed indirizzo del SERVER DI GIOCO ed una volta ricevuti, ad inviarli per la verifica al server GATEWAY per poi attendere la sua risposta entro un termine temporale congruo ma comunque limitato; questa potrà arriverà negativa oppure positiva ed accompagnata dal TOKEN con cui effettuerà poi l'autenticazione/connessione sul/al SERVER DI GIOCO.<br>
 ### Il server di AUTENTICAZIONE
