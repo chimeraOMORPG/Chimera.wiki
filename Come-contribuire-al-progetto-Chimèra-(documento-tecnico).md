@@ -1,4 +1,4 @@
-# DEVMODE per contribuire più facilmente al codice
+# Come abilitare DEVMODE
 Per contribuire nello sviluppo di Chimèra ed in particolare nel disegno/animazione delle scene (che è quello di cui abbiamo più bisogno nella fase iniziale) bypassando tutta la procedura di login che altrimenti costringerebbe ad avviare e tenere aperte 4 applicazioni che comunicano tra loro contemporaneamente:
 * Authentication server
 * Gateway server
