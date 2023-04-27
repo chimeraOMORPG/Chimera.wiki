@@ -1,8 +1,8 @@
-##  UN UNIVERSO VARIEGATO, UN TEAM COMPATTO
+##  Un universo variegato, un team compatto
 
 Per chiunque fosse interessato a contribuire graficamente alla trama principale di Chimera sarà opportuno seguire alcune regole stilistiche che sono riportate nel paragrafo successivo. Questa scelta organizzativa ovviamente non è dovuta ad una qualche forma di limitazione della creatività, ma ha lo scopo di evitare inconsistenze visive durante lo svolgimento della storia che potrebbero generare una cattiva impressione o disorientare il giocatore.
 
-## NON TROPPO SEMPLICE, NON TROPPO COMPLESSO
+## Non troppo semplice, non troppo complesso
 
 A livello visivo, la trama principale di Chimera utilizzerà uno stile molto simile a quello adottato da altri RPG come ad esempio ®Chrono Trigger (Square.co 1955) e ®Star Ocean (Tri-Ace 1996, pubblicato da Square Enix).
 Le caratteristiche principali sono quindi: 
@@ -24,7 +24,7 @@ Le caratteristiche principali sono quindi:
 La dimensione di ogni tile sarà 32x32 e lo sprite di ogni essere umano sarà costituito da due mattonelle verticali e quindi avrà grandezza massima 32x64.
 Gli edifici e gli alberi inoltre saranno molto bassi con conseguente prevalenza della larghezza sull'altezza.
 
-## PER CHI LAVORA IN 3D
+## Per chi lavora in 3D
 
 Chi è più abile nell'ambito tridimensionale e quindi utilizza principalmente gli editor 3D (ad esempio Blender, Maya, Zbrush ed Houdini) non deve sentirsi scoraggiato dal format 2D che è stato scelto. Infatti è possibile contribuire alla creazione di pixelart tramite specifici filtri e metodi di shading che trasformano il rendering in maniera rapida e versatile. Ciò ovviamente non toglie nulla a coloro che lavorano direttamente in 2D che anch'essi sono una parte fondamentale del progetto: i metodi di conversione servono solo per permettere anche agli artisti 3D di partecipare al lato grafico in maniera compatibile con gli standard scelti.
 Queste tecniche possono rivelarsi estremamente utili per "disegnare" personaggi o altre entità che appaiono frequentemente nelle cutscenes o che richiedono numerose animazioni da diverse angolazioni.
@@ -34,7 +34,7 @@ Online si può reperire una buona quantità guide inerenti a questo tipo di conv
 
 Nel paragrafo che segue, verrà illustrato brevemente come applicare in blender uno dei metodi per ottenere il risultato mostrato nell'immagine.
 
-## PIXELART 2D IN BLENDER
+## Pixelart 2D in Blender
 
 Nota: per poter comprendere al meglio questo tutorial è necessario avere delle conoscenze basilari inerenti al suddetto editor 3D (Muoversi tra i menù e nello spazio, creare shaders con l'uso dei nodi, ecc.) ed aver impostato Eevee come motore di rendering.
 
