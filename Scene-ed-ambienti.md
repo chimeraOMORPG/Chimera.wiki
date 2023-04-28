@@ -14,7 +14,7 @@ Diversi gateways solitamente indirizzano verso spawn points differenti ma è anc
 Facciamo un esempio, pensiamo ad una foresta ed ammettiamo che per uscire dalla foresta esistano due strade, magari una più lunga ed una più breve, che però hanno come risultato il medesimo punto di arrivo; come vedete gateways diversi possono avere uno spawn point condiviso.
 
 # Come creare una scena in Godot GE   
-## Morfologia (tecnica) di una scena
+## Morfologia (tecnica) di una scena sul game server
 ![Schermata a 2023-04-28 22-08-03](https://user-images.githubusercontent.com/7826178/235243886-d9cee4f8-449e-42c4-9445-0ee97be067f5.png)<br>
 Una scena o ambiente si presenta come sopra, nella fattispecie, partendo dall'alto:
 * i primi 2 nodi creano l'istanza del mondo di cui sopra e la viewport dove questo si renderizzerà
@@ -36,7 +36,11 @@ Ciascuna delle 3 parti che compongono il nome del gateway è suddivisa quindi da
 ai fini della nostra analisi è sufficiente trovare questo piccolo codice che rappresenta una lista (array) di punti di atterraggio, rappresentati da coordinate su di un piano cartesiano; all'indice troviamo le coordinate x:660px, y:58px, è qui che comparirà il personaggio dopo aver attraversato il gateway.
 2. 02_crystal-rock rappresenta il secondo gateway tra quelli nella lista della scena corrente e trasporterà il character sulla scena di nome "crystal-rock"; questa volta non viene fornito un punto di atterraggio per cui verrà utilizzato il "common spawn point" della scena di destinazione corrispondente sempre all'indice 0 della sua lista di spawnPoints.
 
-## Sul client o sul server
+## Morfologia (tecnica) di una scena sul game client
+![Schermata a 2023-04-28 23-47-01](https://user-images.githubusercontent.com/7826178/235259844-1000acd2-2aa5-42ca-affc-8ed97bf3403c.png)<br>
+La stessa scena sul client si presenterà in questo modo, come si nota la struttura è notevolmente più semplice poiché la logica viene gestita esclusivamente sul game server.
+
+## Sul client o sul server?
 Risposta breve: su entrambi.<br>
 Risposta corretta: La parte logica sul server, la parte grafica sul client.<br>
 Entrando nello specifico, sappiamo che la logica, quindi la fisica cioè i triggers, i movimenti, le collisioni etc. ect. vengono gestiti dal server, in modo che non siano modificabili maliziosamente come invece potrebbe accadere sul client; il servr però, ragionando in termini logici, non ha bisogno di grafica per cui occorrerà che le medesime scene si trovino su entrambi, con le seguenti differenze:
