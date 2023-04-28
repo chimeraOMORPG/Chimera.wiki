@@ -15,15 +15,26 @@ Facciamo un esempio, pensiamo ad una foresta ed ammettiamo che per uscire dalla 
 
 # Come creare una scena in Godot GE   
 ## Morfologia (tecnica) di una scena
-![Schermata a 2023-04-28 22-08-03](https://user-images.githubusercontent.com/7826178/235243886-d9cee4f8-449e-42c4-9445-0ee97be067f5.png)
-
+![Schermata a 2023-04-28 22-08-03](https://user-images.githubusercontent.com/7826178/235243886-d9cee4f8-449e-42c4-9445-0ee97be067f5.png)<br>
 Una scena o ambiente si presenta come sopra, nella fattispecie, partendo dall'alto:
 * i primi 2 nodi creano l'istanza del mondo di cui sopra e la viewport dove questo si renderizzerà
 * map è un nodo tilemap in cui andare a costruire la geografia, anche fisica della scena
 * Characters è semplicemente un nodo contenitore in cui verranno istanziati i giocatori
 * Gateways, come sopra, un contenitore di altri nodi, in questo caso i gateways presenti nella scena:
 
-soffermiamoci un attimo su questi parte...
+soffermiamoci un pò di più su questa parte...<br>
+![Schermata a 2023-04-28 22-18-05](https://user-images.githubusercontent.com/7826178/235245515-f15b27b6-445d-4c73-bd0f-cf9a139f4b0e.png)<br>
+## La nomenclatura è importante<br>
+ai fini del funzionamento del sistema di passaggio da una scena all'altra, vediamo meglio come e perché:<br>
+I Gateways sono nodi del tipo "Aread2D" accompagnanti dal necessario collider come nodo figlio e servono per rilevare l'ingresso nei loro confini da parte di altri nodi come ad esempio personaggi di gioco, infatti all'interno dello script ad esso collegato troviamo:<br>
+![Schermata a 2023-04-28 22-29-14](https://user-images.githubusercontent.com/7826178/235248502-6ef5a1ab-d04d-4bf7-9db4-ddebd97bea1a.png)<br>
+che fa sì che ogni volta che avviene una collisione con un corpo venga chiamata la funzione "sceneChange" accompagnata dall'identificativo del corpo che l'ha generata.<br>
+Il nome del gateway stesso è importante, il numero iniziale indica il numero sequenziale del gateway, dall'alto in basso dovrebbe crescere, anche se potrebbe non determinare un malfunzionamento; la parte del nome delimitata dai trattini bassi indica il nome del nodo di destinazione ed infine il numero finale rappresenta l'indice della lista dei punti si spawn che ogni nodo di destinazione deve avere.<br>
+Ciascuna delle 3 parti che compongono il nome del gateway è suddivisa quindi da un trattino basso "_", per cui:
+1. 01_crystal-rock_01 rappresenta il primo gateway tar quelli nella lista della scena corrente e trasporterà il character sulla scena di nome "crystal-rock", facendolo apparire sulle coordinate definite nello script a corredo della nuova scena che andiamo ad analizzare:<br>
+![Schermata a 2023-04-28 22-47-32](https://user-images.githubusercontent.com/7826178/235251456-cfffe5ed-7666-4c3d-acf9-fd74ecde3b35.png)<br>
+ai fini della nostra analisi è sufficiente trovare questo piccolo codice che rappresenta una lista (array) di punti di atterraggio, rappresentati da coordinate su di un piano cartesiano.
+## Ricapitolando
 
-![Schermata a 2023-04-28 22-18-05](https://user-images.githubusercontent.com/7826178/235245515-f15b27b6-445d-4c73-bd0f-cf9a139f4b0e.png)
+
 
