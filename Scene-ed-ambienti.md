@@ -36,6 +36,13 @@ Ciascuna delle 3 parti che compongono il nome del gateway è suddivisa quindi da
 ai fini della nostra analisi è sufficiente trovare questo piccolo codice che rappresenta una lista (array) di punti di atterraggio, rappresentati da coordinate su di un piano cartesiano; all'indice troviamo le coordinate x:660px, y:58px, è qui che comparirà il personaggio dopo aver attraversato il gateway.
 2. 02_crystal-rock rappresenta il secondo gateway tra quelli nella lista della scena corrente e trasporterà il character sulla scena di nome "crystal-rock"; questa volta non viene fornito un punto di atterraggio per cui verrà utilizzato il "common spawn point" della scena di destinazione corrispondente sempre all'indice 0 della sua lista di spawnPoints.
 
+## Sul client o sul server
+Risposta breve: su entrambi.<br>
+Risposta corretta: La parte logica sul server, la parte grafica sul client.<br>
+Entrando nello specifico, sappiamo che la logica, quindi la fisica cioè i triggers, i movimenti, le collisioni etc. ect. vengono gestiti dal server, in modo che non siano modificabili maliziosamente come invece potrebbe accadere sul client; il servr però, ragionando in termini logici, non ha bisogno di grafica per cui occorrerà che le medesime scene si trovino su entrambi, con le seguenti differenze:
+* Rimuovere dalla scena destinata al game server tutti gli assets grafici e sonori, comprese animazioni di qualsiasi tipo.
+* Rimuovere dalla scena destinata al game client tutti gli elementi logici come i colliders.  
+
 ## Ricapitolando
 Per creare una nuova scena potreste procedere nel seguente modo:<br>
 * Duplicate una tra le scene già presenti sul game-server dandogli il nome che preferite
