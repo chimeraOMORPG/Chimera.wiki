@@ -26,7 +26,7 @@ soffermiamoci un pò di più su questa parte...<br>
 ![Schermata a 2023-04-28 22-18-05](https://user-images.githubusercontent.com/7826178/235245515-f15b27b6-445d-4c73-bd0f-cf9a139f4b0e.png)<br>
 ## La nomenclatura è importante<br>
 ai fini del funzionamento del sistema di passaggio da una scena all'altra, vediamo meglio come e perché:<br>
-I Gateways sono nodi del tipo "Aread2D" accompagnanti dal necessario collider come nodo figlio e servono per rilevare l'ingresso nei loro confini da parte di altri nodi come ad esempio personaggi di gioco, infatti all'interno dello script ad esso collegato troviamo:<br>
+I Gateways sono nodi del tipo "Aread2D" accompagnanti dal necessario collider come nodo figlio e servono per rilevare l'ingresso nei loro confini da parte di altri nodi come ad esempio personaggi di gioco, infatti all'interno dello script ad essi collegato troviamo:<br>
 ![Schermata a 2023-04-28 22-29-14](https://user-images.githubusercontent.com/7826178/235248502-6ef5a1ab-d04d-4bf7-9db4-ddebd97bea1a.png)<br>
 che fa sì che ogni volta che avviene una collisione con un corpo venga chiamata la funzione "sceneChange" accompagnata dall'identificativo del corpo che l'ha generata.<br>
 Il nome del gateway stesso è importante, il numero iniziale indica il numero sequenziale del gateway, dall'alto in basso dovrebbe crescere, anche se potrebbe non determinare un malfunzionamento; la parte del nome delimitata dai trattini bassi indica il nome del nodo di destinazione ed infine il numero finale rappresenta l'indice della lista dei punti si spawn che ogni nodo di destinazione deve avere.<br>
