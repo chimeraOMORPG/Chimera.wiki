@@ -2,7 +2,7 @@
 ## Definizione
 Una scena è uno spazio virtuale all'interno dell'universo di Chimèra.<br>
 L'interno di un bar può essere una scena, come anche un'intera foresta potrebbe esserlo; questo dipende dalle scelte dei designers.<br>
-Normalmente è bene razionalizzare le scene in spazi "autosufficienti" con una geografia ben definita per cui normalmente è bene che l'interno di un bar o di una casa corrispondano ad una scena ma non sarebbe del tutto corretto che un'intera foresta sia costituita da una sola, a meno che non si tratti di una scena esclusivamente scenografica/ornamentale senza troppe dipendenze e complicazioni.
+Normalmente è bene razionalizzare le scene in spazi "autosufficienti" con una geografia ben definita per cui normalmente è giusto che l'interno di un bar o di una casa corrispondano ad una scena ma non sarebbe del tutto corretto che un'intera foresta sia costituita da una sola, a meno che non si tratti di una scena esclusivamente scenografica/ornamentale senza troppe dipendenze e complicazioni.
 
 ## Dal punto di vista tecnico
 Senza entrare troppo nel dettaglio di ciò che avviene sul game server piuttosto che sul game client, diciamo che una scena è "un'istanza di mondo" ed anche se questa definizione può sembrare complicata, è davvero ciò che più la rappresenta tecnicamente.<br>
