@@ -6,7 +6,7 @@ Normalmente è bene razionalizzare le scene in spazi "autosufficienti" con una g
 
 ## Dal punto di vista tecnico
 Senza entrare troppo nel dettaglio di ciò che avviene sul game server piuttosto che sul game client, diciamo che una scena è "un'istanza di mondo" ed anche se questa definizione può sembrare complicata, è davvero ciò che più la rappresenta tecnicamente.<br>
-Ogni scena ha il suo punto di origine degli assi cartesiani, le sue caratteristiche fisiche e le sue logiche per cui all'interno dello stesso server sarà possibile, anzi sarà normale che 2 personaggi passeggino adiacenti o sulle medesime coordinate senza che si vedano e tanto meno che si scontrino/incontrino. Questo è parte della struttura che abbiamo voluto dare alla geografia delle mappe di gioco, che quindi non prevedono mappe enormi suddivise in parti più piccole, bensì direttamente tanti piccole parti, rappresentando una struttura tecnica molto più semplice e leggera da gestire.<br>
+Ogni scena ha il suo punto di origine degli assi cartesiani, le sue caratteristiche fisiche e le sue logiche per cui all'interno dello stesso server sarà possibile, anzi sarà normale che 2 personaggi passeggino adiacenti o sulle medesime coordinate senza che si vedano e tanto meno che si scontrino/incontrino. Questo è parte della struttura che abbiamo voluto dare alla geografia delle mappe di gioco, che quindi non prevedono mappe enormi suddivise in parti più piccole, bensì tante piccole parti, rappresentando una struttura tecnica molto più semplice e leggera da gestire.<br>
 
 ## Passare da una scena ad un'altra
 Questo è possibile tramite dei gateways presenti nella scena di provenienza e degli "spawn points", corrispondenti a dei punti di atterraggio, presenti nella scena di arrivo.<br>
