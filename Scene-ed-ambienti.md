@@ -48,7 +48,7 @@ Entrando nello specifico, sappiamo che la logica, quindi la fisica cioè i trigg
 * Rimuovere dalla scena destinata al game client tutti gli elementi logici come i colliders.  
 
 ## Ricapitolando
-Per creare una nuova scena sul potreste procedere nel seguente modo:<br>
+Per creare una nuova scena potreste procedere nel seguente modo:<br>
 * Duplicate una tra le scene già presenti dandogli il nome che preferite (server e client)
 * Modificate il nome del primo nodo in alto del tipo "SubViewportContainer" in modo che sia identico al nome della scena in cui si trova (server e client)
 * Definite quanti e quali gateways preferite, modificando i loro nomi secondo lo schema descritto sopra* (server)
