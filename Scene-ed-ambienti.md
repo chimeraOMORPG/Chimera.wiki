@@ -26,15 +26,26 @@ soffermiamoci un pò di più su questa parte...<br>
 ![Schermata a 2023-04-28 22-18-05](https://user-images.githubusercontent.com/7826178/235245515-f15b27b6-445d-4c73-bd0f-cf9a139f4b0e.png)<br>
 ## La nomenclatura è importante<br>
 ai fini del funzionamento del sistema di passaggio da una scena all'altra, vediamo meglio come e perché:<br>
-I Gateways sono nodi del tipo "Aread2D" accompagnanti dal necessario collider come nodo figlio e servono per rilevare l'ingresso nei loro confini da parte di altri nodi come ad esempio personaggi di gioco, infatti all'interno dello script ad essi collegato troviamo:<br>
+I Gateways sono nodi del tipo "Aread2D" accompagnanti dal necessario collider come nodo figlio e servono a rilevare l'ingresso nei loro confini da parte di altri nodi come ad esempio personaggi di gioco, infatti all'interno dello script ad essi collegato troviamo:<br>
 ![Schermata a 2023-04-28 22-29-14](https://user-images.githubusercontent.com/7826178/235248502-6ef5a1ab-d04d-4bf7-9db4-ddebd97bea1a.png)<br>
 che fa sì che ogni volta che avviene una collisione con un corpo venga chiamata la funzione "sceneChange" accompagnata dall'identificativo del corpo che l'ha generata.<br>
-Il nome del gateway stesso è importante, il numero iniziale indica il numero sequenziale del gateway, dall'alto in basso dovrebbe crescere, anche se potrebbe non determinare un malfunzionamento; la parte del nome delimitata dai trattini bassi indica il nome del nodo di destinazione ed infine il numero finale rappresenta l'indice della lista dei punti si spawn che ogni nodo di destinazione deve avere.<br>
+Il nome del gateway stesso è importante, il numero iniziale indica il numero sequenziale del gateway, dall'alto in basso dovrebbe crescere, anche se potrebbe non determinare un malfunzionamento; la parte del nome delimitata dai trattini bassi indica il nome del nodo di destinazione ed il numero alla fine rappresenta l'indice della lista dei punti si spawn che ogni nodo di destinazione deve avere.<br>
 Ciascuna delle 3 parti che compongono il nome del gateway è suddivisa quindi da un trattino basso "_", per cui:
-1. 01_crystal-rock_01 rappresenta il primo gateway tar quelli nella lista della scena corrente e trasporterà il character sulla scena di nome "crystal-rock", facendolo apparire sulle coordinate definite nello script a corredo della nuova scena che andiamo ad analizzare:<br>
+1. 01_crystal-rock_01 rappresenta il primo gateway tra quelli nella lista della scena corrente e trasporterà il character sulla scena di nome "crystal-rock", facendolo apparire sulle coordinate definite nello script a corredo della nuova scena che andiamo ad analizzare:<br>
 ![Schermata a 2023-04-28 22-47-32](https://user-images.githubusercontent.com/7826178/235251456-cfffe5ed-7666-4c3d-acf9-fd74ecde3b35.png)<br>
-ai fini della nostra analisi è sufficiente trovare questo piccolo codice che rappresenta una lista (array) di punti di atterraggio, rappresentati da coordinate su di un piano cartesiano.
-## Ricapitolando
+ai fini della nostra analisi è sufficiente trovare questo piccolo codice che rappresenta una lista (array) di punti di atterraggio, rappresentati da coordinate su di un piano cartesiano; all'indice troviamo le coordinate x:660px, y:58px, è qui che comparirà il personaggio dopo aver attraversato il gateway.
+2. 02_crystal-rock rappresenta il secondo gateway tra quelli nella lista della scena corrente e trasporterà il character sulla scena di nome "crystal-rock"; questa volta non viene fornito un punto di atterraggio per cui verrà utilizzato il "common spawn point" della scena di destinazione corrispondente sempre all'indice 0 della sua lista di spawnPoints.
 
+## Ricapitolando
+Per creare una nuova scena potreste procedere nel seguente modo:<br>
+* Duplicate una tra le scene già presenti sul game-server dandogli il nome che preferite
+* Modificate il nome del primo nodo in alto del tipo "SubViewportContainer" in modo che sia identico al nome della scena in cui si trova
+* Definite quanti e quali gateways preferite, modificando i loro nomi secondo lo schema descritto sopra*
+* Spostate i nodi del/i gateway/s scena appena creata secondo le vostre necessità
+* Create uno script che abbia lo stesso nome della vostra scena ed aggiungetelo al primo nodo in alto
+* Definite la lista spawnPoints nello script al punto precedente avendo cura che abbia almeno un valore, che corrisponderà al common spawn point della vostra nuova scena.
+
+*) Se desiderate che uno dei vostri gateway porti ad un nuovo spawn point della scena di destinazione contattate lo staff tecnico per concordarne l'aggiunta, per quanto di vostra competenza, delimitatevi a realizzare la nuova scena senza modificare quelle esistenti. 
+ 
 
 
