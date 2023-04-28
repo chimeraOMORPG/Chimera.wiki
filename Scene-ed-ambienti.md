@@ -48,13 +48,14 @@ Entrando nello specifico, sappiamo che la logica, quindi la fisica cioè i trigg
 * Rimuovere dalla scena destinata al game client tutti gli elementi logici come i colliders.  
 
 ## Ricapitolando
-Per creare una nuova scena potreste procedere nel seguente modo:<br>
-* Duplicate una tra le scene già presenti sul game-server dandogli il nome che preferite
-* Modificate il nome del primo nodo in alto del tipo "SubViewportContainer" in modo che sia identico al nome della scena in cui si trova
-* Definite quanti e quali gateways preferite, modificando i loro nomi secondo lo schema descritto sopra*
-* Spostate i nodi del/i gateway/s scena appena creata secondo le vostre necessità
-* Create uno script che abbia lo stesso nome della vostra scena ed aggiungetelo al primo nodo in alto
-* Definite la lista spawnPoints nello script al punto precedente avendo cura che abbia almeno un valore, che corrisponderà al common spawn point della vostra nuova scena.
+Per creare una nuova scena sul potreste procedere nel seguente modo:<br>
+* Duplicate una tra le scene già presenti dandogli il nome che preferite (server e client)
+* Modificate il nome del primo nodo in alto del tipo "SubViewportContainer" in modo che sia identico al nome della scena in cui si trova (server e client)
+* Definite quanti e quali gateways preferite, modificando i loro nomi secondo lo schema descritto sopra* (server)
+* Spostate i nodi del/i gateway/s scena appena creata secondo le vostre necessità (server)
+* Create uno script che abbia lo stesso nome della vostra scena e sostituitelo al primo nodo in alto senza cancellare quello che risulta attualmente collegato (server)
+* Definite la lista spawnPoints nello script al punto precedente avendo cura che abbia almeno un valore, che corrisponderà al common spawn point della vostra nuova scena. (server)
+* Ottimizzate togliendo ed aggiungendo ciò che va sul client e ciò che va sul server come spiegato nel precedente paragrafo.
 
 *) Se desiderate che uno dei vostri gateway porti ad un nuovo spawn point della scena di destinazione contattate lo staff tecnico per concordarne l'aggiunta, per quanto di vostra competenza, delimitatevi a realizzare la nuova scena senza modificare quelle esistenti. 
  
