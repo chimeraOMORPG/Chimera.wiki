@@ -53,7 +53,7 @@ Per creare una nuova scena potreste procedere nel seguente modo:<br>
 * Modificate il nome del primo nodo in alto del tipo "SubViewportContainer" in modo che sia identico al nome della scena in cui si trova (server e client)
 * Definite quanti e quali gateways preferite, modificando i loro nomi secondo lo schema descritto sopra* (server)
 * Spostate i nodi del/i gateway/s scena appena creata secondo le vostre necessità (server)
-* Create uno script che abbia lo stesso nome della vostra scena e sostituitelo al primo nodo in alto senza cancellare quello che risulta attualmente collegato (server)
+* Create uno script che abbia lo stesso nome della vostra scena e sostituitelo al primo nodo in alto senza cancellare quello che risulta attualmente collegato, poiché si tratta di quello necessario alla scena da cui avete duplicato la vostra (server)
 * Definite la lista spawnPoints nello script al punto precedente avendo cura che abbia almeno un valore, che corrisponderà al common spawn point della vostra nuova scena. (server)
 * Ottimizzate togliendo ed aggiungendo ciò che va sul client e ciò che va sul server come spiegato nel precedente paragrafo.
 
