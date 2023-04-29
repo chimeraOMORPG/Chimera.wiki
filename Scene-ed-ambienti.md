@@ -34,7 +34,7 @@ Ciascuna delle 3 parti che compongono il nome del gateway è suddivisa quindi da
 1. 01_crystal-rock_01 rappresenta il primo gateway tra quelli nella lista della scena corrente e trasporterà il character sulla scena di nome "crystal-rock", facendolo apparire sulle coordinate definite nello script a corredo della scena di destinazione, che andiamo ad analizzare:<br>
 ![Schermata a 2023-04-28 22-47-32](https://user-images.githubusercontent.com/7826178/235251456-cfffe5ed-7666-4c3d-acf9-fd74ecde3b35.png)<br>
 ai fini della nostra analisi è sufficiente trovare questo piccolo codice che rappresenta una lista (array) di punti di atterraggio, rappresentati da coordinate su di un piano cartesiano; all'indice interessato troviamo le coordinate x:660px, y:58px, è qui che comparirà il personaggio dopo aver attraversato il gateway.
-2. 02_crystal-rock rappresenta il secondo gateway tra quelli nella lista della scena corrente e trasporterà il character sulla scena di nome "crystal-rock"; questa volta non viene fornito un punto di atterraggio per cui verrà utilizzato il "common spawn point" della scena di destinazione corrispondente sempre all'indice 0 della sua lista di spawnPoints.
+2. 02_crystal-rock rappresenta il secondo gateway tra quelli nella lista della scena corrente e trasporterà il character sulla scena di nome "crystal-rock"; questa volta non viene fornito un punto di atterraggio per cui verrà utilizzato il "common spawn point" della scena di destinazione corrispondente sempre all'indice 0 della sua lista di spawn points.
 
 ## Morfologia (tecnica) di una scena sul game client
 ![Schermata a 2023-04-28 23-47-01](https://user-images.githubusercontent.com/7826178/235259844-1000acd2-2aa5-42ca-affc-8ed97bf3403c.png)<br>
