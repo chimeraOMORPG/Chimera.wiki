@@ -43,7 +43,7 @@ La stessa scena sul client si presenterà in questo modo, come si nota la strutt
 ## Sul client o sul server?
 Risposta breve: su entrambi.<br>
 Risposta corretta: La parte logica sul server, la parte grafica sul client.<br>
-Entrando nello specifico, sappiamo che la logica, quindi la fisica cioè i triggers, i movimenti, le collisioni etc. ect. vengono gestiti dal server, in modo che non siano modificabili maliziosamente come invece potrebbe accadere sul client; il servr però, ragionando in termini logici, non ha bisogno di grafica per cui occorrerà che le medesime scene si trovino su entrambi, con le seguenti differenze:
+Entrando nello specifico, sappiamo che la logica, quindi la fisica cioè i triggers, i movimenti, le collisioni etc. ect. vengono gestiti dal server, in modo che non siano modificabili maliziosamente come invece potrebbe accadere se avvenisse sul client; il server però, ragionando in termini logici, non ha bisogno di grafica per cui occorrerà che le medesime scene si trovino su entrambi, con le seguenti indicazioni:
 * Rimuovere dalla scena destinata al game server tutti gli assets grafici e sonori, comprese animazioni di qualsiasi tipo.
 * Rimuovere dalla scena destinata al game client tutti gli elementi logici come i colliders.  
 
